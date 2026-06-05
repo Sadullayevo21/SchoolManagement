@@ -1,6 +1,6 @@
 using Models.Teachers;
 
-namespace Services.Teacher;
+namespace Services.TeacherFile;
 
 public interface ITeacherService
 {

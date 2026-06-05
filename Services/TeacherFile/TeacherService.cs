@@ -1,6 +1,6 @@
-using Models;
+using Models.Teachers;
 
-namespace Services;
+namespace Services.TeacherFile;
 
 public class TeacherService : ITeacherService
 {
@@ -16,7 +16,7 @@ public class TeacherService : ITeacherService
             Id = Guid.NewGuid(),
             FirstName = "Azizbek",
             LastName = "Salimov",
-            Adress = "Toshkent"
+            Address = "Toshkent"
         };
         
         teachers[1] = new Teacher
@@ -24,7 +24,7 @@ public class TeacherService : ITeacherService
             Id = Guid.Parse("3bc86ae4-c475-4355-9b97-2cd8ed52eece"),
             FirstName = "Nodir",
             LastName = "Odilov",
-            Adress = "Toshkent"
+            Address = "Toshkent"
         };
         
         teachers[2] = new Teacher
@@ -32,7 +32,7 @@ public class TeacherService : ITeacherService
             Id = Guid.Parse("95413238-8c7c-413b-83aa-6e513c88b4df"),
             FirstName = "Abror",
             LastName = "Orifov",
-            Adress = "Toshkent"
+            Address = "Toshkent"
         };
     }
     public void CreateTeacher(Teacher teacher)

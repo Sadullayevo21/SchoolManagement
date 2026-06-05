@@ -1,6 +1,6 @@
 using Models.Students;
 
-namespace Services.Student;
+namespace Services.StudentFile;
 
 public class StudentService : IStudentService
 {
@@ -14,7 +14,9 @@ public class StudentService : IStudentService
         students[0] = new Student
         {
             Id = Guid.NewGuid(),
-            FirstName = "Omadjon"
+            FirstName = "Omadjon",
+            LastName = "Ismoilov",
+            Address = "Toshkent"
         };
         
         students[1] = new Student
@@ -22,7 +24,7 @@ public class StudentService : IStudentService
             Id = Guid.Parse("3dc2988f-4345-4266-88d0-36f9bc121ff0"),
             FirstName = "Akbar",
             LastName = "Aliyev",
-            Adress = "Toshkent"
+            Address = "Toshkent"
         };
         
         students[2] = new Student
@@ -30,7 +32,7 @@ public class StudentService : IStudentService
             Id = Guid.Parse("a4437ee1-2703-435d-a0ad-ba69c537b6b2"),
             FirstName = "Ahmad",
             LastName = "Inomov",
-            Adress = "Toshkent"
+            Address = "Toshkent"
         };
     }
     public void CreateStudent(Student student)
@@ -106,7 +108,7 @@ public class StudentService : IStudentService
 
         foreach(Student storageStudent in this.students)
         {
-            if (storageTeacher?.Id == student.Id)
+            if (storageStudent?.Id == student.Id)
             {
                 storageStudent.FirstName = student.FirstName;
                 storageStudent.LastName = student.LastName;

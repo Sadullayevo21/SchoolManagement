@@ -1,9 +1,10 @@
 ﻿using Models.Students;
 using Models.Teachers;
-using Services.Student;
-using Services.Teacher;
+using Services.StudentFile;
+using Services.TeacherFile;
 
 ITeacherService teacherService = new TeacherService();
+IStudentService studentService = new StudentService(); 
 
 string choice;
 
@@ -43,7 +44,7 @@ do
             Slist();
             break;
         case "6":
-            Snew;
+            Snew();
             break;
         case "7":
             Supdate();
@@ -217,7 +218,7 @@ do
 
         if(student is not null)
         {
-        var updatedStudent = new student
+        var updatedStudent = new Student
         {
             Id = student.Id,
             FirstName = "Updated",
@@ -225,7 +226,7 @@ do
         };
 
         studentService.UpdateStudent(updatedStudent);
-        studentService.PrintTeacher(student);
+        studentService.PrintStudent(student);
 
         }
     }

@@ -1,6 +1,6 @@
 using Models.Students;
 
-namespace Services.Student;
+namespace Services.StudentFile;
 
 public interface IStudentService
 {
